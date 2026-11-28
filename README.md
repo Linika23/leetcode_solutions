@@ -6,17 +6,16 @@ java and c++ solutions to leetcode problems with approach, complexity analysis a
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 95 | 19 | 62 | 14 |
+| 96 | 19 | 63 | 14 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 7 days | 48 |
+| 1 days | 7 days | 49 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-29 | 1 |
 | 2026-10-31 | 2 |
 | 2026-11-01 | 4 |
 | 2026-11-03 | 2 |
@@ -30,19 +29,20 @@ java and c++ solutions to leetcode problems with approach, complexity analysis a
 | 2026-11-19 | 1 |
 | 2026-11-20 | 1 |
 | 2026-11-24 | 1 |
+| 2026-11-28 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 45 | 47% |
-| Greedy | 33 | 35% |
-| Depth-First Search | 31 | 33% |
-| Binary Tree | 30 | 32% |
-| Tree | 30 | 32% |
-| Breadth-First Search | 26 | 27% |
+| Greedy | 33 | 34% |
+| Depth-First Search | 32 | 33% |
+| Binary Tree | 30 | 31% |
+| Tree | 30 | 31% |
+| Breadth-First Search | 27 | 28% |
 | Hash Table | 21 | 22% |
-| Heap (Priority Queue) | 18 | 19% |
+| Heap (Priority Queue) | 19 | 20% |
 | Sorting | 18 | 19% |
 | String | 16 | 17% |
 
@@ -59,26 +59,27 @@ java and c++ solutions to leetcode problems with approach, complexity analysis a
 | [Binary Tree](Topics/binary-tree/) | 30 |
 | [Bipartite Graph](Topics/bipartite-graph/) | 2 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 1 |
-| [Breadth-First Search](Topics/breadth-first-search/) | 26 |
+| [Breadth-First Search](Topics/breadth-first-search/) | 27 |
 | [Bucket Sort](Topics/bucket-sort/) | 2 |
 | [Counting](Topics/counting/) | 5 |
 | [Counting Sort](Topics/counting-sort/) | 1 |
 | [Data Stream](Topics/data-stream/) | 2 |
 | [Data Structures](Topics/data-structures/) | 0 |
-| [Depth-First Search](Topics/depth-first-search/) | 31 |
+| [Depth-First Search](Topics/depth-first-search/) | 32 |
 | [Design](Topics/design/) | 4 |
+| [Dijkstra's Algorithm](Topics/dijkstra/) | 1 |
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 4 |
 | [DP on Trees](Topics/dp-on-trees/) | 2 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 7 |
 | [Game Theory](Topics/game-theory/) | 1 |
 | [Graph Coloring](Topics/graph-coloring/) | 1 |
-| [Graph Theory](Topics/graph/) | 7 |
+| [Graph Theory](Topics/graph/) | 8 |
 | [Greedy](Topics/greedy/) | 33 |
 | [Hash Function](Topics/hash-function/) | 1 |
 | [Hash Table](Topics/hash-table/) | 21 |
 | [Heap](Topics/heap/) | 0 |
-| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 18 |
+| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 19 |
 | [Iterator](Topics/iterator/) | 1 |
 | [Linked List](Topics/linked-list/) | 2 |
 | [Lowest Common Ancestor](Topics/lowest-common-ancestor/) | 2 |
@@ -90,6 +91,7 @@ java and c++ solutions to leetcode problems with approach, complexity analysis a
 | [Queue](Topics/queue/) | 1 |
 | [Quickselect](Topics/quickselect/) | 1 |
 | [Quicksort](Topics/quicksort/) | 1 |
+| [Shortest Path](Topics/shortest-path/) | 1 |
 | [Simulation](Topics/simulation/) | 2 |
 | [Sliding Window](Topics/sliding-window/) | 2 |
 | [Sorting](Topics/sorting/) | 18 |
