@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-11-20T15:32:26.562Z",
+  "updatedAt": "2026-11-28T17:11:13.929Z",
   "problems": [
     {
       "frontendId": "94",
@@ -464,6 +464,26 @@
           "path": "0733-flood-fill/0733-flood-fill.java",
           "sha": "be239cc565dd27a92ce744db8094b093c26a8c55",
           "lastSyncedAt": "2026-11-04T14:50:27.680Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "743",
+      "title": "Network Delay Time",
+      "slug": "network-delay-time",
+      "problemName": "0743-network-delay-time",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/network-delay-time/",
+      "folderPath": "0743-network-delay-time/",
+      "readmePath": "0743-network-delay-time/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0743-network-delay-time.java",
+          "path": "0743-network-delay-time/0743-network-delay-time.java",
+          "sha": "36da889ae4637274d500a7e50b9d6a27a680dd96",
+          "lastSyncedAt": "2026-11-28T17:11:13.929Z"
         }
       ]
     },
