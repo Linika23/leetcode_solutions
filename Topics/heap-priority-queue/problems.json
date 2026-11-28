@@ -5,7 +5,7 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-10-30T19:59:59.536Z",
+  "updatedAt": "2026-11-28T17:11:13.929Z",
   "problems": [
     {
       "frontendId": "23",
@@ -164,6 +164,26 @@
           "path": "0703-kth-largest-element-in-a-stream/0703-kth-largest-element-in-a-stream.java",
           "sha": "b949515b770d9f2cd9a4d3135cf3f81192c3d510",
           "lastSyncedAt": "2026-10-02T15:41:13.783Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "743",
+      "title": "Network Delay Time",
+      "slug": "network-delay-time",
+      "problemName": "0743-network-delay-time",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/network-delay-time/",
+      "folderPath": "0743-network-delay-time/",
+      "readmePath": "0743-network-delay-time/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0743-network-delay-time.java",
+          "path": "0743-network-delay-time/0743-network-delay-time.java",
+          "sha": "36da889ae4637274d500a7e50b9d6a27a680dd96",
+          "lastSyncedAt": "2026-11-28T17:11:13.929Z"
         }
       ]
     },
