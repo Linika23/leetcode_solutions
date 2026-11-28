@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "shortest-path",
+    "name": "Shortest Path",
+    "tagId": "61076"
+  },
+  "updatedAt": "2026-11-28T17:11:13.929Z",
+  "problems": [
+    {
+      "frontendId": "743",
+      "title": "Network Delay Time",
+      "slug": "network-delay-time",
+      "problemName": "0743-network-delay-time",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/network-delay-time/",
+      "folderPath": "0743-network-delay-time/",
+      "readmePath": "0743-network-delay-time/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0743-network-delay-time.java",
+          "path": "0743-network-delay-time/0743-network-delay-time.java",
+          "sha": "36da889ae4637274d500a7e50b9d6a27a680dd96",
+          "lastSyncedAt": "2026-11-28T17:11:13.929Z"
+        }
+      ]
+    }
+  ]
+}
