@@ -5,7 +5,7 @@
     "name": "Union-Find",
     "tagId": "23"
   },
-  "updatedAt": "2026-11-16T16:28:01.716Z",
+  "updatedAt": "2026-11-29T19:00:11.069Z",
   "problems": [
     {
       "frontendId": "130",
@@ -132,6 +132,26 @@
           "path": "1020-number-of-enclaves/1020-number-of-enclaves.java",
           "sha": "bc564c7302b6791cf38dbb12cfbace75e917ad72",
           "lastSyncedAt": "2026-11-11T08:30:38.102Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1631",
+      "title": "Path With Minimum Effort",
+      "slug": "path-with-minimum-effort",
+      "problemName": "1631-path-with-minimum-effort",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/path-with-minimum-effort/",
+      "folderPath": "1631-path-with-minimum-effort/",
+      "readmePath": "1631-path-with-minimum-effort/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1631-path-with-minimum-effort.java",
+          "path": "1631-path-with-minimum-effort/1631-path-with-minimum-effort.java",
+          "sha": "e946cc127b9fe8bcdb66025bb7db8bacf3f47573",
+          "lastSyncedAt": "2026-11-29T19:00:11.069Z"
         }
       ]
     },
