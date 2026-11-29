@@ -6,17 +6,16 @@ java and c++ solutions to leetcode problems with approach, complexity analysis a
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 97 | 19 | 64 | 14 |
+| 98 | 19 | 65 | 14 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 7 days | 49 |
+| 1 days | 7 days | 50 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-31 | 2 |
 | 2026-11-01 | 4 |
 | 2026-11-03 | 2 |
 | 2026-11-04 | 3 |
@@ -30,44 +29,45 @@ java and c++ solutions to leetcode problems with approach, complexity analysis a
 | 2026-11-20 | 1 |
 | 2026-11-24 | 1 |
 | 2026-11-28 | 2 |
+| 2026-11-30 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 45 | 46% |
-| Depth-First Search | 33 | 34% |
+| Array | 46 | 47% |
+| Depth-First Search | 34 | 35% |
 | Greedy | 33 | 34% |
 | Binary Tree | 30 | 31% |
 | Tree | 30 | 31% |
-| Breadth-First Search | 28 | 29% |
-| Hash Table | 21 | 22% |
-| Heap (Priority Queue) | 20 | 21% |
-| Sorting | 18 | 19% |
+| Breadth-First Search | 29 | 30% |
+| Hash Table | 21 | 21% |
+| Heap (Priority Queue) | 21 | 21% |
+| Sorting | 18 | 18% |
 | String | 16 | 16% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 46 |
+| [Array](Topics/array/) | 47 |
 | [Backtracking](Topics/backtracking/) | 0 |
 | [Bidirectional Search](Topics/bidirectional-search/) | 2 |
 | [Binary Lifting](Topics/binary-lifting/) | 2 |
-| [Binary Search](Topics/binary-search/) | 1 |
+| [Binary Search](Topics/binary-search/) | 2 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 11 |
 | [Binary Tree](Topics/binary-tree/) | 30 |
 | [Bipartite Graph](Topics/bipartite-graph/) | 2 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 1 |
-| [Breadth-First Search](Topics/breadth-first-search/) | 28 |
+| [Breadth-First Search](Topics/breadth-first-search/) | 29 |
 | [Bucket Sort](Topics/bucket-sort/) | 2 |
 | [Counting](Topics/counting/) | 5 |
 | [Counting Sort](Topics/counting-sort/) | 1 |
 | [Data Stream](Topics/data-stream/) | 2 |
 | [Data Structures](Topics/data-structures/) | 0 |
-| [Depth-First Search](Topics/depth-first-search/) | 33 |
+| [Depth-First Search](Topics/depth-first-search/) | 34 |
 | [Design](Topics/design/) | 4 |
-| [Dijkstra's Algorithm](Topics/dijkstra/) | 1 |
+| [Dijkstra's Algorithm](Topics/dijkstra/) | 2 |
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 4 |
 | [DP on Trees](Topics/dp-on-trees/) | 2 |
@@ -79,12 +79,12 @@ java and c++ solutions to leetcode problems with approach, complexity analysis a
 | [Hash Function](Topics/hash-function/) | 1 |
 | [Hash Table](Topics/hash-table/) | 21 |
 | [Heap](Topics/heap/) | 0 |
-| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 20 |
+| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 21 |
 | [Iterator](Topics/iterator/) | 1 |
 | [Linked List](Topics/linked-list/) | 2 |
 | [Lowest Common Ancestor](Topics/lowest-common-ancestor/) | 2 |
 | [Math](Topics/math/) | 5 |
-| [Matrix](Topics/matrix/) | 8 |
+| [Matrix](Topics/matrix/) | 9 |
 | [Merge Sort](Topics/merge-sort/) | 1 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 1 |
@@ -103,5 +103,5 @@ java and c++ solutions to leetcode problems with approach, complexity analysis a
 | [Tree](Topics/tree/) | 30 |
 | [Trie](Topics/trie/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 7 |
-| [Union-Find](Topics/union-find/) | 7 |
+| [Union-Find](Topics/union-find/) | 8 |
 <!---LeetHub Summary End-->
