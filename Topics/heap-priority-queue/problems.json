@@ -5,7 +5,7 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-11-28T18:18:38.375Z",
+  "updatedAt": "2026-11-29T19:00:11.069Z",
   "problems": [
     {
       "frontendId": "23",
@@ -284,6 +284,26 @@
           "path": "1046-last-stone-weight/1046-last-stone-weight.java",
           "sha": "1b503f57ccdf9b118017e53c118cd0a850221936",
           "lastSyncedAt": "2026-10-04T15:23:10.445Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1631",
+      "title": "Path With Minimum Effort",
+      "slug": "path-with-minimum-effort",
+      "problemName": "1631-path-with-minimum-effort",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/path-with-minimum-effort/",
+      "folderPath": "1631-path-with-minimum-effort/",
+      "readmePath": "1631-path-with-minimum-effort/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1631-path-with-minimum-effort.java",
+          "path": "1631-path-with-minimum-effort/1631-path-with-minimum-effort.java",
+          "sha": "e946cc127b9fe8bcdb66025bb7db8bacf3f47573",
+          "lastSyncedAt": "2026-11-29T19:00:11.069Z"
         }
       ]
     },
