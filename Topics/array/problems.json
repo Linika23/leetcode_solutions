@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-13T18:11:20.185Z",
+  "updatedAt": "2026-11-29T19:00:11.069Z",
   "problems": [
     {
       "frontendId": "27",
@@ -664,6 +664,26 @@
           "path": "1578-minimum-time-to-make-rope-colorful/1578-minimum-time-to-make-rope-colorful.java",
           "sha": "ea4b6994db75afbf0afcdb57c05399be7f17c958",
           "lastSyncedAt": "2026-10-16T16:06:42.565Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1631",
+      "title": "Path With Minimum Effort",
+      "slug": "path-with-minimum-effort",
+      "problemName": "1631-path-with-minimum-effort",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/path-with-minimum-effort/",
+      "folderPath": "1631-path-with-minimum-effort/",
+      "readmePath": "1631-path-with-minimum-effort/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1631-path-with-minimum-effort.java",
+          "path": "1631-path-with-minimum-effort/1631-path-with-minimum-effort.java",
+          "sha": "e946cc127b9fe8bcdb66025bb7db8bacf3f47573",
+          "lastSyncedAt": "2026-11-29T19:00:11.069Z"
         }
       ]
     },
