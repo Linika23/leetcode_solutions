@@ -2,9 +2,10 @@
   "version": 1,
   "topic": {
     "slug": "binary-search",
-    "name": "Binary Search"
+    "name": "Binary Search",
+    "tagId": "11"
   },
-  "updatedAt": "2026-09-20T17:30:41.246Z",
+  "updatedAt": "2026-11-29T19:00:11.069Z",
   "problems": [
     {
       "frontendId": "222",
@@ -23,6 +24,26 @@
           "path": "0222-count-complete-tree-nodes/0222-count-complete-tree-nodes.java",
           "sha": "b77f5153e7353fed5d3a63fd5af4d3d5975d0fa4",
           "lastSyncedAt": "2026-09-20T17:30:41.246Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1631",
+      "title": "Path With Minimum Effort",
+      "slug": "path-with-minimum-effort",
+      "problemName": "1631-path-with-minimum-effort",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/path-with-minimum-effort/",
+      "folderPath": "1631-path-with-minimum-effort/",
+      "readmePath": "1631-path-with-minimum-effort/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1631-path-with-minimum-effort.java",
+          "path": "1631-path-with-minimum-effort/1631-path-with-minimum-effort.java",
+          "sha": "e946cc127b9fe8bcdb66025bb7db8bacf3f47573",
+          "lastSyncedAt": "2026-11-29T19:00:11.069Z"
         }
       ]
     }
