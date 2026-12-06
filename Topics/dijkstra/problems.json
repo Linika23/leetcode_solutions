@@ -5,7 +5,7 @@
     "name": "Dijkstra's Algorithm",
     "tagId": "71093"
   },
-  "updatedAt": "2026-11-29T19:00:11.069Z",
+  "updatedAt": "2026-12-06T18:02:09.821Z",
   "problems": [
     {
       "frontendId": "743",
@@ -44,6 +44,26 @@
           "path": "1631-path-with-minimum-effort/1631-path-with-minimum-effort.java",
           "sha": "e946cc127b9fe8bcdb66025bb7db8bacf3f47573",
           "lastSyncedAt": "2026-11-29T19:00:11.069Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1976",
+      "title": "Number of Ways to Arrive at Destination",
+      "slug": "number-of-ways-to-arrive-at-destination",
+      "problemName": "1976-number-of-ways-to-arrive-at-destination",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-ways-to-arrive-at-destination/",
+      "folderPath": "1976-number-of-ways-to-arrive-at-destination/",
+      "readmePath": "1976-number-of-ways-to-arrive-at-destination/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1976-number-of-ways-to-arrive-at-destination.java",
+          "path": "1976-number-of-ways-to-arrive-at-destination/1976-number-of-ways-to-arrive-at-destination.java",
+          "sha": "1be6962f3c12adfbd9e79be9ef0ed8a3cbcb796c",
+          "lastSyncedAt": "2026-12-06T18:02:09.821Z"
         }
       ]
     }
