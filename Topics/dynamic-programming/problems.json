@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-11-28T18:18:38.375Z",
+  "updatedAt": "2026-12-06T18:02:09.821Z",
   "problems": [
     {
       "frontendId": "45",
@@ -164,6 +164,26 @@
           "path": "1578-minimum-time-to-make-rope-colorful/1578-minimum-time-to-make-rope-colorful.java",
           "sha": "ea4b6994db75afbf0afcdb57c05399be7f17c958",
           "lastSyncedAt": "2026-10-16T16:06:42.565Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1976",
+      "title": "Number of Ways to Arrive at Destination",
+      "slug": "number-of-ways-to-arrive-at-destination",
+      "problemName": "1976-number-of-ways-to-arrive-at-destination",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-ways-to-arrive-at-destination/",
+      "folderPath": "1976-number-of-ways-to-arrive-at-destination/",
+      "readmePath": "1976-number-of-ways-to-arrive-at-destination/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1976-number-of-ways-to-arrive-at-destination.java",
+          "path": "1976-number-of-ways-to-arrive-at-destination/1976-number-of-ways-to-arrive-at-destination.java",
+          "sha": "1be6962f3c12adfbd9e79be9ef0ed8a3cbcb796c",
+          "lastSyncedAt": "2026-12-06T18:02:09.821Z"
         }
       ]
     }
