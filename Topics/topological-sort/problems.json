@@ -5,7 +5,7 @@
     "name": "Topological Sort",
     "tagId": "26"
   },
-  "updatedAt": "2026-11-20T15:32:26.562Z",
+  "updatedAt": "2026-12-06T18:02:09.821Z",
   "problems": [
     {
       "frontendId": "207",
@@ -44,6 +44,26 @@
           "path": "0210-course-schedule-ii/0210-course-schedule-ii.java",
           "sha": "b424ccae4665dd3af274fd7789e0d4132c0223b7",
           "lastSyncedAt": "2026-11-20T15:32:26.562Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1976",
+      "title": "Number of Ways to Arrive at Destination",
+      "slug": "number-of-ways-to-arrive-at-destination",
+      "problemName": "1976-number-of-ways-to-arrive-at-destination",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-ways-to-arrive-at-destination/",
+      "folderPath": "1976-number-of-ways-to-arrive-at-destination/",
+      "readmePath": "1976-number-of-ways-to-arrive-at-destination/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1976-number-of-ways-to-arrive-at-destination.java",
+          "path": "1976-number-of-ways-to-arrive-at-destination/1976-number-of-ways-to-arrive-at-destination.java",
+          "sha": "1be6962f3c12adfbd9e79be9ef0ed8a3cbcb796c",
+          "lastSyncedAt": "2026-12-06T18:02:09.821Z"
         }
       ]
     }
