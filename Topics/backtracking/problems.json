@@ -2,8 +2,30 @@
   "version": 1,
   "topic": {
     "slug": "backtracking",
-    "name": "Backtracking"
+    "name": "Backtracking",
+    "tagId": "14"
   },
-  "updatedAt": "2026-09-20T17:17:17.152Z",
-  "problems": []
+  "updatedAt": "2026-12-09T08:14:40.435Z",
+  "problems": [
+    {
+      "frontendId": "797",
+      "title": "All Paths From Source to Target",
+      "slug": "all-paths-from-source-to-target",
+      "problemName": "0797-all-paths-from-source-to-target",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/all-paths-from-source-to-target/",
+      "folderPath": "0797-all-paths-from-source-to-target/",
+      "readmePath": "0797-all-paths-from-source-to-target/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0797-all-paths-from-source-to-target.java",
+          "path": "0797-all-paths-from-source-to-target/0797-all-paths-from-source-to-target.java",
+          "sha": "8ec59b3ec2781663f8493c5614f30da41a45351f",
+          "lastSyncedAt": "2026-12-09T08:14:40.435Z"
+        }
+      ]
+    }
+  ]
 }
