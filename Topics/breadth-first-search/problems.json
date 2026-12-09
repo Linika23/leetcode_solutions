@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-11-29T20:20:25.190Z",
+  "updatedAt": "2026-12-09T08:14:40.435Z",
   "problems": [
     {
       "frontendId": "100",
@@ -404,6 +404,26 @@
           "path": "0787-cheapest-flights-within-k-stops/0787-cheapest-flights-within-k-stops.java",
           "sha": "8a50c43fdb817aa166bf13b732dddf21541568a4",
           "lastSyncedAt": "2026-11-28T18:18:38.375Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "797",
+      "title": "All Paths From Source to Target",
+      "slug": "all-paths-from-source-to-target",
+      "problemName": "0797-all-paths-from-source-to-target",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/all-paths-from-source-to-target/",
+      "folderPath": "0797-all-paths-from-source-to-target/",
+      "readmePath": "0797-all-paths-from-source-to-target/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0797-all-paths-from-source-to-target.java",
+          "path": "0797-all-paths-from-source-to-target/0797-all-paths-from-source-to-target.java",
+          "sha": "8ec59b3ec2781663f8493c5614f30da41a45351f",
+          "lastSyncedAt": "2026-12-09T08:14:40.435Z"
         }
       ]
     },
